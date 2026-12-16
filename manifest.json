@@ -1,0 +1,7 @@
+
+{
+  "name": "TrackMate",
+  "short_name": "TrackMate",
+  "start_url": "./index.html",
+  "display": "standalone"
+}
